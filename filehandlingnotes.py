@@ -6,6 +6,7 @@
 #"x" creates a new file but raises an error if the file already exists.
 #when a missing file is opened in read mode Python raises a FileNotFoundError because the file does not exist
 #read()	Reads the complete file,readline()	Reads one line,readlines()	Reads all lines and returns a list
+#read(size) reads only a specific number of characters (or bytes) from a file
 #write() writes a single string into a file,writelines() writes multiple strings from an iterable, such as a list.
 #writelines() doesn't add newline characters automatically We must manually add \n if we want each string on a separate line
 #We should close a file to release system resources and ensure buffered data is properly written.
@@ -25,6 +26,9 @@
 #file-related exceptions can be handled using try and except blocks.
 #line-by-line reading useful for large files because it is memory-efficient
 # because Python processes one line at a time instead of loading the entire file into memory.
+#The truncate(size) method changes the size of a file to a specific number of bytes.
+#Python's os module lets you manage the file itself on your computer perform file operations.
+#flush() forces Python to save your written data to the file right now
 #mode: r	Meaning:Read	file must exist:Yes
 #w	        Write/overwrite	            No
 #a	          Append	                No

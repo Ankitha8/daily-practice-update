@@ -1,0 +1,5 @@
+Hello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to Python

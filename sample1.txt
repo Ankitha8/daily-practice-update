@@ -1,0 +1,41 @@
+Apple
+Banana
+Mango
+Orange
+Hello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to PythonHello Python
+I am learning file handling.
+Welcome to Python
+
+Welcome to Python

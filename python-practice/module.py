@@ -39,3 +39,11 @@
 #Sys module Used to interact with Python's runtime environment.
 #getcwd() gives the current working directory,listdir() displays the files and folders in a directory.
 #Package:A collection of modules,Usually a directory,Organizes related modules,Eg: mypackage/
+#__name__ is a special built-in variable in Python that stores the name of the current module.
+#if __name__ == "__main__" It checks whether a Python file is being run directly or imported into another file.
+#pip install is used to install external Python packages
+#import: Imports the entire module.
+#from import: Imports a specific function, class or variable from a module.
+#__init__.py is a file used to identify and initialize a Python package. It can also contain package initialization code.
+#sys.path is a list of directories where Python searches for modules when we import them.
+#A circular import happens when two or more Python modules import each other.Example:file1.py imports file2.py. file2.py imports file1.py.

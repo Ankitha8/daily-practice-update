@@ -1,0 +1,49 @@
+opened chrome went to amazone website and pressed ctrl+shift+I to open Chrome Developer Tools.
+Open the Network tab. Refresh the page using Ctrl + R.
+clicked on 3 random requests and got this
+REQ1: method GET 
+ URL https://redirect.prod.experiment.routing.cloudfront.aws.a2z.com/x.png?timestamp=1797879550132
+status code 302 not found
+
+REQ2: https://www.amazon.in/rd/uedata?rid=JG2PBRQ9ZQQ6AQJ5C1D6&sid=258-3054857-5247905&rx=IFWsi9lT06CVjCm8zDwLrQ
+Request method
+GET
+Status code 200 OK
+
+REQ3:chrome-extension://ojplmecpdpgccookcobabopnaifgidhf/assets/index-DvXQwIg4.js
+Request method
+GET
+Status code 200 OK
+
+Situation	                  HTTP method	Expected status code
+Add a new student	             POST	        201 Created
+Show all students	              GET	          200 OK
+Student 999 does not exist	      GET	       404 Not Found
+Change only age of student 101	 PATCH	          200 OK
+Delete student 102	             DELETE	       204 No Content
+User not logged in tries to     
+view students	                  GET	       401 Unauthorized
+
+given:{
+    "id": 101,
+    "name": "Asha",
+    "course": "Python",
+    "age": 20
+}
+using PUT to change age from 20 to 21:
+{
+    "id": 101,
+    "name": "Asha",
+    "course": "Python",
+    "age": 21
+}
+Using PATCH to change age from 20 to 21:
+{
+    "age": 21
+}
+Identify URL components https://sms.example.com:8000/students/101?fields=name
+https → Scheme  
+sms.example.com → Domain
+ 8000 → Port 
+/students/101 → Path 
+?fields=name → Query string

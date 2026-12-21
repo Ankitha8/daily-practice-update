@@ -21,6 +21,17 @@
 #It commonly exchanges data using JSON.
 #EST APIs allow frontend and backend applications to communicate.
 
+Status code	Meaning
+200	OK – Success
+201	Created
+204	No Content
+400	Bad Request
+401	Unauthorized
+403	Forbidden
+404	Not Found
+422	Unprocessable Entity
+500	Internal Server Error
+
 #API VS REST API:
 #API:- General way for applications to communicate,Can use different communication methods,Broad concept
 #REST API:- IT is a API that follows REST principles,Commonly uses HTTP,A type of API
